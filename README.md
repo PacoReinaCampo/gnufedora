@@ -1,6 +1,6 @@
-# gnumach
+# gnufedora
 ## QueenField
 
-![QueenField](../main/mach.svg)
+![QueenField](../main/fedora.svg)
 
-**Kernel for RTOS**
+**Distribution for RTOS**

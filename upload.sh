@@ -44,5 +44,5 @@
 
 git submodule update --init --recursive --remote
 git add *
-git commit -m "Working in gnumach"
+git commit -m "Working in gnufedora"
 git push origin main
